@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Video Compilation Page</title>
+</head>
+
+<body>
+    <main>
+        <h1>Getting into Airsoft</h1>
+        <p>Most of us guys have dreamed of playing pretend war with our mates. Tackling the battlefield with no risk of injury or death. But being able to splurge on cool accesories like our favorite first-person shooter game! Well, look no further than this page. Here you will find all of the tips and tricks you need to know to get into this amazing sport.</p>
+        <section>
+            <h2>What gear do you need</h2>
+            <p>On the subject of gear there are a few things to keep in mind:</p>
+            <ul>
+                <li>You can make this hobby as expensive or inexpensive as you want.</li>
+                <li>You don't need any gear to just start out.</li>
+                <li>Spending money doesn't win any games.</li>
+            </ul>
+            <p>Knowing this may lower the barrier to entry. It's important to first learn if you actually love the sport, before you spend any money on equipment.</p>       
+            <iframe 
+            width="550" height="315" 
+            src="https://www.youtube.com/embed/LyCUtfsyBqQ?si=5veO6RiHlHA-dNFg" 
+            title="Starting out with Airsoft Gear" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            allowfullscreen
+            ></iframe>
+        
+        </section>
+        <section>
+            <h2>Where to skirm</h2>
+          <p>In the world of airsoft, there are many types of skirms to be had. You might be interested in a Close Quarters Battle or "CQB" for your first session. Or you might like to play in the outdoors as you can see in the example video below. If realism is your thing, you could always try out a Milsim event (military simulation).</p>
+          <iframe
+          width="550" height="315"
+          src="https://www.youtube.com/embed/lraTvZC_Dnk?si=KnYA41Sw8YaonKtR"
+          title="Open Field Skirmish"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+          ></iframe>
+        </section>
+        <section>
+            <h2>Top 10 tips and tricks</h2>
+            <p>During the game of airsoft, there are many things that can go wrong in your preparation. But these tips might make you a better prepared player, so you can tackle the battlefield with the utmost confidence!</p>
+            <iframe
+              width="560" height="315" 
+              src="https://www.youtube.com/embed/lRCPTcrXJd0?si=gdTPoymwoI8oKdkO" 
+              title="Top 10 Airsoft Tips" 
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+        </section>
+    </main>
+
+</body>
+
+</html>
